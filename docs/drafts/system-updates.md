@@ -5,7 +5,7 @@ search:
 
 # System Updates
 
-??? new-addition "New addition: Training & Gaps charts<span class="meta">27th November 2026</span>"
+??? new-addition "New addition: Training & elearning charts<span class="meta">27th November 2026</span>"
 
     <span data-uuid="4208a034-6ddd-4cbe-83c6-306a2f8d3680" style="display:none"></span>
 
