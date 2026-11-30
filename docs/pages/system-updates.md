@@ -44,11 +44,12 @@ This page highlights the main user-facing improvements, additions and feature re
     <video src="../assets/media/videos/system-updates/training-and-gaps-chart.mp4" autoplay loop muted playsinline preload="none"></video>
 
     <span data-uuid="8e32c220-41b7-40ab-9037-2382ee82a431" style="display:none"></span>
+    **Chart types:**
 
-    1. :lucide-bar-chart-horizontal-big: **Stacked Bars** - As demonstrated in the clip above, provides a breakdown of training and e-learning statuses across sites, templates or roles.
-    2. :lucide-layout-dashboard: **Treemap** - Uses area on the page and hierarchy to visualise training and e-learning statuses proportionally.
-    3. :lucide-grid: **Heatmap** - Highlights areas of non-compliance through a visual matrix of site against training, making it easy to identify patterns and problem areas.
-    4. :lucide-calendar-1: **Calendar** - Displays training and e-learning workloads in a calendar view. For training, it also includes a useful session proposal feature, helping you plan and schedule training sessions.
+    - :lucide-bar-chart-horizontal-big: **Stacked Bars** - As demonstrated in the clip above, provides a breakdown of training and e-learning statuses across sites, templates or roles.
+    - :lucide-layout-dashboard: **Treemap** - Uses area on the page and hierarchy to visualise training and e-learning statuses proportionally.
+    - :lucide-grid: **Heatmap** - Highlights areas of non-compliance through a visual matrix of site against training, making it easy to identify patterns and problem areas.
+    - :lucide-calendar-1: **Calendar** - Displays training and e-learning workloads in a calendar view. For training, it also includes a useful **session proposal** feature, helping you plan and schedule training sessions.
 
 ??? improvement "Improvement: Cadence graph overhaul<span class="meta">27th November 2026</span>"
 
