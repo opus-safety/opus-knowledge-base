@@ -19,7 +19,7 @@ search:
     test
     1. :lucide-bar-chart-horizontal-big: **Stacked Bars** - As demonstrated in the clip above, provides a breakdown of training and e-learning statuses across sites, templates or roles.
     2. :lucide-layout-dashboard: **Treemap** - Uses area on the page and hierarchy to visualise training and e-learning statuses proportionally.
-    3. :lucide-grid: **Heatmap** - Highlights areas of non-compliance through a visual matrix of training and site data, making it easy to identify patterns and problem areas.
+    3. :lucide-grid: **Heatmap** - Highlights areas of non-compliance through a visual matrix of site against training, making it easy to identify patterns and problem areas.
     4. :lucide-calendar-1: **Calendar** - Displays training and e-learning workloads in a calendar view. For training, it also includes a useful session proposal feature, helping you plan and schedule training sessions.
 
 ??? improvement "Improvement: Cadence graph overhaul<span class="meta">27th November 2026</span>"
