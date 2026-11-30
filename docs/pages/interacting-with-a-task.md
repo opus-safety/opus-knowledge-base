@@ -59,8 +59,8 @@ You can post comments in the task log by using the comment section, which is loc
 You can add sub-tasks to a task by clicking the button in the task actions list. They are a useful way to break large or complex pieces of work into smaller, more manageable parts.
 
 <span data-uuid="18d7db20-bbfc-42ff-9f85-28c1b2f79985" style="display:none"></span>
-![](../assets/media/occ-captures/tasks/uuid/todo-actions-a-add-sub-task-z-light-mode.png#only-light){ style="border-radius: 8px" width="400" loading=lazy }
-![](../assets/media/occ-captures/tasks/uuid/todo-actions-a-add-sub-task-z-dark-mode.png#only-dark){ style="border-radius: 8px" width="400" loading=lazy }
+![](../assets/media/occ-captures/tasks/uuid/todo-actions-a-add-sub-task-z-light-mode.png#only-light){ style="border-radius: 8px" width="200" loading=lazy }
+![](../assets/media/occ-captures/tasks/uuid/todo-actions-a-add-sub-task-z-dark-mode.png#only-dark){ style="border-radius: 8px" width="200" loading=lazy }
 
 ??? example "Example - Using Sub Tasks with Incidents"
 
