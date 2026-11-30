@@ -17,10 +17,10 @@ search:
 
     <span data-uuid="8e32c220-41b7-40ab-9037-2382ee82a431" style="display:none"></span>
     test
-    1. Stacked Bars – As demonstrated in the clip above, provides a breakdown of training and e-learning statuses across sites, templates or roles.
-    2. Treemap – Uses space and hierarchical groupings to visualise training and e-learning statuses, with the size of each section representing its relative proportion.
-    3. Heatmap – Highlights areas of non-compliance through a visual matrix of training and site data, making it easy to identify patterns and problem areas.
-    4. Calendar – Displays training and e-learning workloads in a calendar view. For training, it also includes a useful session proposal feature, helping you plan and schedule training sessions.
+    1. **Stacked Bars** – As demonstrated in the clip above, provides a breakdown of training and e-learning statuses across sites, templates or roles.
+    2. **Treemap** – Uses space and hierarchical groupings to visualise training and e-learning statuses, with the size of each section representing its relative proportion.
+    3. **Heatmap** – Highlights areas of non-compliance through a visual matrix of training and site data, making it easy to identify patterns and problem areas.
+    4. **Calendar** – Displays training and e-learning workloads in a calendar view. For training, it also includes a useful session proposal feature, helping you plan and schedule training sessions.
 
 ??? improvement "Improvement: Cadence graph overhaul<span class="meta">27th November 2026</span>"
 
