@@ -16,7 +16,7 @@ search:
     <video src="../assets/media/videos/system-updates/training-and-gaps-chart.mp4" autoplay loop muted playsinline preload="none"></video>
 
     <span data-uuid="8e32c220-41b7-40ab-9037-2382ee82a431" style="display:none"></span>
-    test
+
     1. :lucide-bar-chart-horizontal-big: **Stacked Bars** - As demonstrated in the clip above, provides a breakdown of training and e-learning statuses across sites, templates or roles.
     2. :lucide-layout-dashboard: **Treemap** - Uses area on the page and hierarchy to visualise training and e-learning statuses proportionally.
     3. :lucide-grid: **Heatmap** - Highlights areas of non-compliance through a visual matrix of site against training, making it easy to identify patterns and problem areas.
