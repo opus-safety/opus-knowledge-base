@@ -28,7 +28,7 @@ search:
     <span data-uuid="5ed30aa8-979c-4435-be83-7fd31376db42" style="display:none"></span>
     <video src="../assets/media/videos/system-updates/task-preferences.mp4" autoplay loop muted playsinline preload="none" style="border-radius: 8px"></video>
 
-??? improvement "Improvement: Autosaving<span class="meta">30th November 2026</span>"
+??? improvement "Improvement: Submission autosave<span class="meta">30th November 2026</span>"
 
     <span data-uuid="3703bc4c-f539-4604-8842-fa2be755c14b" style="display:none"></span>
 
@@ -37,7 +37,7 @@ search:
 
     This means you can pick up where you left off if you get interrupted by a loss of internet connection or accidentally closing the window.
 
-    You can change the autosave interval and access your locally backed-up submissions at any time via the Saving answers section in your account preferences.
+    You can change the autosave interval and access your locally backed-up submissions at any time via the **Saving answers** section in your account preferences.
 
     <span data-uuid="c496139c-dfae-4631-8fc7-33129ae5e924" style="display:none"></span>
     [Open your autosave settings :lucide-arrow-up-right:](https://cloud.opus-safety.co.uk/my/preferences/forms-and-audits#preferences-setting-sub-section-saving_answers){ .md-button .custom-button-slate .custom-button--slim }
