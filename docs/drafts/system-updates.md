@@ -10,7 +10,7 @@ search:
     <span data-uuid="4208a034-6ddd-4cbe-83c6-306a2f8d3680" style="display:none"></span>
 
     <span data-uuid="1485b4c3-4819-4e4e-a6a8-2a31e5f82a46" style="display:none"></span>
-    Some new charts are available via the Training & Gaps report to visually show the state of your employee's training and elearning requirements.
+    Some new charts are available via the **Training & Gaps** report to visually show the state of your employee's training and elearning requirements.
 
     <span data-uuid="8b71116d-7cc6-4bd0-b567-6839950054f5" style="display:none"></span>
     <video src="../assets/media/videos/system-updates/training-and-gaps-chart.mp4" autoplay loop muted playsinline preload="none"></video>
