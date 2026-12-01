@@ -21,6 +21,9 @@ search:
 
     Take a look around and discover how you can tailor your account to better suit your needs.
 
+    <span data-uuid="820b840c-1c4e-448a-a8c0-0c74fa466dd2" style="display:none"></span>
+    [My preferences :lucide-arrow-up-right:](https://cloud.opus-safety.co.uk/my/preferences){ .md-button .custom-button-slate .custom-button--slim target="_blank" rel="noopener" }
+
     <span data-uuid="212a0afb-49f9-41ae-a089-d2ff5a868229" style="display:none"></span>
     ![](../assets/media/system-update-captures/preferences-d3cf4c57-light-mode.png#only-light){ style="border-radius: 8px" loading=lazy }
     ![](../assets/media/system-update-captures/preferences-d3cf4c57-dark-mode.png#only-dark){ style="border-radius: 8px" loading=lazy }
