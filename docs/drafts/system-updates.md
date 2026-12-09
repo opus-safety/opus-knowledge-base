@@ -14,6 +14,13 @@ search:
 
     Documents can now be marked as sensitive, restricting access to view files to users with the appropriate authorisation. As with sensitive checklist actions, the system will also log who has requested access to a document and the reason provided.
 
+    <span data-uuid="2f036c4e-06ea-4549-b9a9-fb18e144c1dc" style="display:none"></span>
+    ![](../assets/media/system-update-captures/sensitive-data-b6ed3654-light-mode.png#only-light){ style="border-radius: 8px" width="500" loading=lazy }
+    ![](../assets/media/system-update-captures/sensitive-data-b6ed3654-dark-mode.png#only-dark){ style="border-radius: 8px" width="500" loading=lazy }
+
+    <span data-uuid="c72580d0-087b-4421-bfc8-3f02c280b60a" style="display:none"></span>
+    You can find this setting when creating or editing a document or document template.
+
 ??? improvement "Improvement: Better elearning certificates<span class="meta">3rd December 2026</span>"
 
     <span data-uuid="c60e777f-44d7-493e-bf1f-190f494f8feb" style="display:none"></span>
