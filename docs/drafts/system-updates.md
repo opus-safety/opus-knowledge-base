@@ -18,6 +18,10 @@ search:
         1. <span class="mb-label mb-label-orange">Time to report (hours)</span> - Shows the number of hours between the incident occurrence date and when it was reported. Useful for monitoring how promptly incidents are being reported.
         2. <span class="mb-label mb-label-pink">Time spent open (days)</span> – Shows how many days a task has remained open or unresolved. This figure updates automatically approximately every 8 hours, helping you identify tasks that are taking longer than others to investigate or complete.
 
+    <span data-uuid="05a13611-4446-4c8d-b34b-67c02ced0082" style="display:none"></span>
+    ![](../assets/media/system-update-captures/sign-off-dc0a7c7e-light-mode.png#only-light){ style="border-radius: 8px" width="500" loading=lazy }
+    ![](../assets/media/system-update-captures/sign-off-dc0a7c7e-dark-mode.png#only-dark){ style="border-radius: 8px" width="500" loading=lazy }
+
     !!! warning
 
         <span data-uuid="1e49f616-884a-44f0-af37-5d8a68fa360b" style="display:none"></span>
