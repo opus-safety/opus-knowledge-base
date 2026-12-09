@@ -12,9 +12,9 @@ search:
     <span data-uuid="13622f79-b41a-44c7-9629-fa1167ac9766" style="display:none"></span>
     New customisation options are now available to be configured for your use of our incident report type.
 
-    1. Sign-off: We can enable a sign-off feature for your injury and/or near miss tasks that get reported in-system. The sign-off will require an authorised user within your organisation to sign-off on the task before it can be resolved. The authorisation can be given to as many or as few managers/administrators as you'd like.
-    2. Escalation: We can enable an escalation feature for your injury, near miss and/or undetermined incident tasks. The escalation will generate a new task at a site of your choosing based on the number of days open since occurrence.
-    3. New output fields: Two new output fields are available for incidents and can be viewed in-system or via task exports:
+    1. **:lucide-pen-tool: Sign-off:** We can enable a sign-off feature for your injury and/or near miss tasks that get reported in-system. The sign-off will require an authorised user within your organisation to sign-off on the task before it can be resolved. The authorisation can be given to as many or as few managers/administrators as you'd like.
+    2. **:lucide-arrow-up-square: Escalation:** We can enable an escalation feature for your injury, near miss and/or undetermined incident tasks. The escalation will generate a new task at a site of your choosing based on the number of days open since occurrence.
+    3. **:lucide-form-input: New output fields:** Two new output fields are available for incidents and can be viewed in-system or via task exports:
         1. <span class="mb-label mb-label-orange">Time to report (hours)</span> - Shows the number of hours between the incident occurrence date and when it was reported. Useful for monitoring how promptly incidents are being reported.
         2. <span class="mb-label mb-label-pink">Time spent open (days)</span> – Shows how many days a task has remained open or unresolved. This figure updates automatically approximately every 8 hours, helping you identify tasks that are taking longer than others to investigate or complete.
 
