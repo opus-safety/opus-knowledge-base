@@ -27,3 +27,6 @@ search:
 
     <span data-uuid="92361d57-51bc-42ef-86c0-3f573a0ea464" style="display:none"></span>
     We've improved the style of our e-learning certificates!
+
+    <span data-uuid="3efa23f6-aae6-4023-b64f-d64caa5900a0" style="display:none"></span>
+    ![](../assets/media/other/screenshots/example-elearning-certificate.png){ style="border-radius: 8px" loading=lazy }
