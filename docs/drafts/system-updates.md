@@ -21,6 +21,9 @@ search:
     <span data-uuid="c72580d0-087b-4421-bfc8-3f02c280b60a" style="display:none"></span>
     You can find this setting when creating or editing a document or document template.
 
-??? improvement "Improvement: Better elearning certificates<span class="meta">3rd December 2026</span>"
+??? improvement "Improvement: Better e-learning certificates<span class="meta">3rd December 2026</span>"
 
     <span data-uuid="c60e777f-44d7-493e-bf1f-190f494f8feb" style="display:none"></span>
+
+    <span data-uuid="92361d57-51bc-42ef-86c0-3f573a0ea464" style="display:none"></span>
+    We've improved the style of our e-learning certificates!
