@@ -4,3 +4,23 @@ search:
 ---
 
 # System Updates
+
+??? improvement "Improvement: Incident sign-off & escalation"
+
+    <span data-uuid="1b6a0df9-68ff-4786-9d10-9112249cfb42" style="display:none"></span>
+
+    <span data-uuid="13622f79-b41a-44c7-9629-fa1167ac9766" style="display:none"></span>
+    New customisation options are now available to be configured for your use of our incident report type.
+
+    1. Sign-off: We can enable a sign-off feature for your injury and/or near miss tasks that get reported in-system. The sign-off will require an authorised user within your organisation to sign-off on the task before it can be resolved. The authorisation can be given to as many or as few managers/administrators as you'd like.
+    2. Escalation: We can enable an escalation feature for your injury, near miss and/or undetermined incident tasks. The escalation will generate a new task at a site of your choosing based on the number of days open since occurrence.
+    3. New output fields. Two new output fields are available to view in-system or via your exports for:
+        1. Time to report (hours)
+        2. Time spent open (days)
+
+    !!! warning
+
+        <span data-uuid="1e49f616-884a-44f0-af37-5d8a68fa360b" style="display:none"></span>
+
+        <span data-uuid="c721591a-c884-46e5-a860-643bb00b8ba7" style="display:none"></span>
+        All of these features will only be available to new incident tasks created since this update was released.
