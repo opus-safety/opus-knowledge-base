@@ -34,11 +34,12 @@ search:
     <span data-uuid="23188ae9-fe48-4e8a-a470-934121f10546" style="display:none"></span>
 
     <span data-uuid="92361d57-51bc-42ef-86c0-3f573a0ea464" style="display:none"></span>
-    We've given our e-learning certificates a fresh new look!
+    Some improvements to our e-learning certificates:
 
-    Certificates now include a QR code that can be scanned to view a digital copy and verify the certificate's authenticity.
 
-    We've also made certificates available to download as soon as a course is completed, giving users the opportunity to obtain a copy of the certificate themselves.
+    - :lucide-paintbrush: **Styling:** We've given our e-learning certificates a fresh new look!
+    - :lucide-qr-code: **QR code:** Certificates now include a QR code that can be scanned to view a digital copy and verify the certificate's authenticity.
+    - :lucide-hand-helping: **Self-serve:** We've made certificates available to download as soon as a course is completed, giving users the opportunity to obtain a copy of the certificate themselves.
 
     Existing certificates can be viewed or downloaded by selecting the relevant course from an employee's record in manage mode.
 
