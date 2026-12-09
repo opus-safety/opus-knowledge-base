@@ -62,7 +62,7 @@ This page highlights the main user-facing improvements, additions and feature re
     <span data-uuid="23188ae9-fe48-4e8a-a470-934121f10546" style="display:none"></span>
 
     <span data-uuid="92361d57-51bc-42ef-86c0-3f573a0ea464" style="display:none"></span>
-    Some improvements to our e-learning certificates:
+    We have released some improvements to our e-learning certificates!
 
 
     - :lucide-paintbrush: **Styling:** We've given our e-learning certificates a fresh new look!
