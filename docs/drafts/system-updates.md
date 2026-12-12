@@ -22,12 +22,26 @@ search:
     ![](../assets/media/system-update-captures/sign-off-dc0a7c7e-light-mode.png#only-light){ style="border-radius: 8px" width="500" loading=lazy }
     ![](../assets/media/system-update-captures/sign-off-dc0a7c7e-dark-mode.png#only-dark){ style="border-radius: 8px" width="500" loading=lazy }
 
+    <span data-uuid="d91df709-5714-44e3-b3b1-d33964158599" style="display:none"></span>
+
+    <div class="grid" markdown>
+
+    <div markdown>
+
+    <span data-uuid="dbdc250d-3d13-42bf-934a-faf4622ac9ee" style="display:none"></span>
+
     !!! warning
 
         <span data-uuid="1e49f616-884a-44f0-af37-5d8a68fa360b" style="display:none"></span>
 
         <span data-uuid="c721591a-c884-46e5-a860-643bb00b8ba7" style="display:none"></span>
-        All of these features will only be available to new incident tasks created since this update was released.
+        All of the features in this update will only be available to new incident tasks created since this update was released.
+
+    </div>
+
+    <div markdown>
+
+    <span data-uuid="2921db83-4dce-4bea-8fe4-b7e24f6d0a2a" style="display:none"></span>
 
     !!! question "Interested in enabling these features?"
 
@@ -38,3 +52,7 @@ search:
 
         <span data-uuid="e14f0189-320a-4b9c-9b9d-1a3caca7301c" style="display:none"></span>
         [Contact us :lucide-send:](#){ .md-button .custom-button-emerald .custom-button--force-dark .custom-button--borderless onclick="event.preventDefault(); window.supportWidget.open();" }
+
+    </div>
+
+    </div>
