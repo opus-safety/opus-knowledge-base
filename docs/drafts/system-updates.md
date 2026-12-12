@@ -29,5 +29,12 @@ search:
         <span data-uuid="c721591a-c884-46e5-a860-643bb00b8ba7" style="display:none"></span>
         All of these features will only be available to new incident tasks created since this update was released.
 
-    <span data-uuid="046f8c93-c4ea-41c2-8a71-863ad68e3181" style="display:none"></span>
-    [Contact us](){ .md-button .custom-button-emerald .custom-button--bordered }
+    !!! question "Interested in enabling these features?"
+
+        <span data-uuid="5328101e-481e-455b-b892-324ed0c00362" style="display:none"></span>
+
+        <span data-uuid="77776e2b-af6a-48fd-8ada-6665e2c730b3" style="display:none"></span>
+        If you're interested in enabling any of these new incident features please contact us know below.
+
+        <span data-uuid="e14f0189-320a-4b9c-9b9d-1a3caca7301c" style="display:none"></span>
+        [Contact us :lucide-send:](#){ .md-button .custom-button-emerald .custom-button--force-dark .custom-button--borderless onclick="event.preventDefault(); window.supportWidget.open();" }
