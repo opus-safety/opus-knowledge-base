@@ -462,10 +462,10 @@ This page highlights the main user-facing improvements, additions and feature re
         <span data-uuid="e8288b41-2e08-41d5-9cc6-00ce41ce883a" style="display:none"></span>
 
         <span data-uuid="0ee3541f-7a34-418f-8d30-a464e9e7c1f4" style="display:none"></span>
-        If you're interested in enabling this report type please let us know below.
+        If you're interested in enabling this report type please contact us know below.
 
         <span data-uuid="04f08803-fb10-46bc-86f0-0585f08d4452" style="display:none"></span>
-        [Let us know :lucide-send:](#){ .md-button .custom-button-emerald .custom-button--force-dark .custom-button--borderless onclick="event.preventDefault(); window.supportWidget.open();" }
+        [Contact us :lucide-send:](#){ .md-button .custom-button-emerald .custom-button--force-dark .custom-button--borderless onclick="event.preventDefault(); window.supportWidget.open();" }
 
 ??? improvement "Improvement: Overhauled incident form<span class="meta">2nd October 2026</span>"
 
