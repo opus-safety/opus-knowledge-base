@@ -28,3 +28,6 @@ search:
 
         <span data-uuid="c721591a-c884-46e5-a860-643bb00b8ba7" style="display:none"></span>
         All of these features will only be available to new incident tasks created since this update was released.
+
+    <span data-uuid="046f8c93-c4ea-41c2-8a71-863ad68e3181" style="display:none"></span>
+    [Contact us](){ .md-button .custom-button-emerald .custom-button--bordered }
