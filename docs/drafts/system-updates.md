@@ -48,7 +48,7 @@ search:
         <span data-uuid="5328101e-481e-455b-b892-324ed0c00362" style="display:none"></span>
 
         <span data-uuid="77776e2b-af6a-48fd-8ada-6665e2c730b3" style="display:none"></span>
-        If you're interested in enabling any of these new incident features please contact us know below.
+        If you're interested in enabling any of these new incident features please contact us below.
 
         <span data-uuid="e14f0189-320a-4b9c-9b9d-1a3caca7301c" style="display:none"></span>
         [Contact us :lucide-send:](#){ .md-button .custom-button-emerald .custom-button--force-dark .custom-button--borderless onclick="event.preventDefault(); window.supportWidget.open();" }
