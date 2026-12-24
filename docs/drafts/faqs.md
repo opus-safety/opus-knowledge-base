@@ -196,7 +196,7 @@ The questions below come up most often about **Opus Compliance Cloud**. Many of 
     <span data-uuid="c219f899-dd80-42e0-8159-161516f3324a" style="display:none"></span>
 
     <span data-uuid="b3429342-4b7d-4d41-8377-7d44db48e347" style="display:none"></span>
-    Registration links are sent by managers rather than by the system, for three reasons:
+    Registration links are designed to be self-served and sent by managers rather than by the system, for three reasons:
 
     - **Reliable delivery.** System-generated emails can be flagged as spam or blocked by security filters, especially in bulk; a manager's own email reliably arrives.
     - **Personalised communication.** Managers can wrap the registration link in a tailored welcome message with company-specific instructions - warmer than a generic system email.
