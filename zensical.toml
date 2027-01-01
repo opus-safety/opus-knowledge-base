@@ -14,7 +14,9 @@ site_name        = "Opus Knowledge Base"
 repo_url         = "#"
 site_description = "A knowledge repository for Opus Compliance Cloud"
 site_author      = "Opus Support"
-copyright        = "Copyright &copy; 2026 Opus Safety Ltd"
+# The year rolls over by itself each January (assets/javascripts/copyright-year.js);
+# the one written here is the no-JavaScript fallback. Keep the span.
+copyright        = "Copyright &copy; <span class='mb-copyright-year'>2027</span> Opus Safety Ltd"
 #site_url        = "https://www.example.com/"
 
 # Paths relative to docs_dir

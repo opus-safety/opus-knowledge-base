@@ -80,6 +80,7 @@
   <template id="__mb-nav-tree"><ul>{% for item in nav.items %}{{ mb_nav_node(item) }}{% endfor %}</ul></template>
   <template id="__mb-tag-colours">{% for t in config.extra.mb_created_tags or [] %}{% if t is mapping and t.colour %}<span data-tag="{{ t.name | e }}" data-colour="{{ t.colour | e }}"></span>{% endif %}{% endfor %}</template>
   <script src="{{ 'assets/javascripts/nav-links.js' | url }}" defer></script>
+  <script src="{{ 'assets/javascripts/copyright-year.js' | url }}" defer></script>
   {# Without JavaScript nav-links.js never runs and every placeholder would stay
      blank. Paint a visible notice into any still-empty placeholder instead —
      scoped to <noscript> so JS-enabled visitors never see it, even briefly.
